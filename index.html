@@ -1,0 +1,1393 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>aaarkee | Academic Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f4f3f6",
+                    "outline": "#727783",
+                    "on-primary-fixed-variant": "#6a5188",
+                    "background": "#faf9fc",
+                    "on-primary-fixed": "#251b3d",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#dacefd",
+                    "on-secondary-fixed-variant": "#625981",
+                    "secondary-fixed": "#e8e1f5",
+                    "inverse-on-surface": "#f4f3f6",
+                    "outline-variant": "#d2cedb",
+                    "primary": "#6a5188",
+                    "primary-fixed-dim": "#c0b1e4",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#4d3a66",
+                    "primary-container": "#4d3a66",
+                    "on-background": "#1a1b1e",
+                    "tertiary-fixed-dim": "#d2c9e0",
+                    "on-tertiary-container": "#dacefd",
+                    "tertiary": "#625981",
+                    "surface-dim": "#e4e1e8",
+                    "inverse-surface": "#2e2e33",
+                    "tertiary-container": "#967BB6",
+                    "inverse-primary": "#dacefd",
+                    "on-surface-variant": "#625981",
+                    "secondary-fixed-dim": "#cbc4db",
+                    "surface-tint": "#6a5188",
+                    "surface": "#faf9fc",
+                    "surface-container-highest": "#e5e1e9",
+                    "on-surface": "#1a1b1e",
+                    "on-secondary-fixed": "#1b142d",
+                    "secondary-container": "#e8e1f5",
+                    "secondary": "#625981",
+                    "surface-container-high": "#efecf3",
+                    "on-primary-container": "#f4f3f6",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f6f3f8",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9fc",
+                    "on-secondary-container": "#4d3a66",
+                    "surface-container": "#f4f3f6",
+                    "on-tertiary-fixed": "#1a1b1e",
+                    "surface-variant": "#e5e1e9",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "4px",
+                    "lg": "8px",
+                    "xl": "24px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Newsreader"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #6a5188 0%, #967BB6 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-label text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9fc]/80 dark:bg-[#1a1b1e]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="font-['Newsreader'] text-2xl font-bold italic text-[#6a5188] dark:text-[#dacefd]">aaarkee</span>
+<div class="hidden lg:flex items-center gap-8 font-['Newsreader'] font-medium tracking-tight">
+<a class="text-[#6a5188] dark:text-[#dacefd] border-b-2 border-[#6a5188] pb-1 transition-all duration-300" href="#">Archives</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-all duration-300 active:scale-95 transform" href="#">Collections</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-all duration-300 active:scale-95 transform" href="#">Journal</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-all duration-300 active:scale-95 transform" href="#">Studio</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 text-[#6a5188] dark:text-[#dacefd] font-['Manrope'] font-medium hover:opacity-80 transition-all">Sign In</button>
+<button class="px-8 py-2.5 bg-primary text-on-primary rounded-full font-['Manrope'] font-medium shadow-sm hover:opacity-90 transition-all active:scale-95">Curate</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-40 pb-24 px-12 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative z-10">
+<span class="inline-block py-1 px-4 rounded-full bg-primary-fixed text-primary text-sm font-bold tracking-widest uppercase mb-6">Elevating Knowledge</span>
+<h1 class="font-body text-6xl md:text-7xl text-on-background leading-tight mb-8">
+                    The <span class="italic font-bold text-primary">Academic Atelier</span> for Modern Minds.
+                </h1>
+<p class="font-label text-on-surface-variant text-lg max-w-xl mb-10 leading-relaxed">
+                    Access a curated library of high-end educational resources, technical guides, and cinematic video tutorials designed for scholarly excellence.
+                </p>
+<!-- Search Bar -->
+<div class="relative group max-w-lg">
+<div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full pl-16 pr-6 py-5 bg-surface-container-high rounded-full border-none focus:ring-2 focus:ring-primary/30 focus:bg-surface-container-lowest font-label text-on-surface placeholder:text-on-surface-variant transition-all shadow-sm group-hover:shadow-md" placeholder="Search for materials..." type="text"/>
+<button class="absolute right-3 top-2.5 bottom-2.5 px-6 hero-gradient text-on-primary rounded-full font-bold text-xs uppercase tracking-widest flex items-center justify-center">Search</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-fixed/30 rounded-full blur-3xl"></div>
+<div class="relative rounded-xl overflow-hidden shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-700">
+<img class="w-full h-[500px] object-cover" data-alt="Classical library interior with modern wooden architecture, soft sunlight filtering through windows, and organized academic stacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeIr7MyuSvP7nMp_k7zPK82ZQ-n7reyP0FlahbTKywZREI4mw9gzLFZLCN5oQLDiG_CTVCcaohw2jR0cuXodR_dqv1mjE2car2wWuy1W01GZvYQhV-7XSLlu5sI0febT3mlvSmIc8KzJr9ErRB7NjpT8DV8XRXD8gCXIODFU8zUIH049XvWAqL1-2vkA57GttucwMKiU0s2H6BeXfTrvXNiP6OP8m7uOhgsbOLEeLOguLqpn6ppJNIrkDSR_WwW77obrfQqHfFG9c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent"></div>
+</div>
+<div class="absolute -bottom-10 -left-10 p-8 bg-surface-container-lowest rounded-xl shadow-lg max-w-xs transform -rotate-3">
+<div class="flex items-center gap-4 mb-3">
+<div class="p-2 bg-secondary-container rounded-lg">
+<span class="material-symbols-outlined text-primary">auto_stories</span>
+</div>
+<span class="font-label font-bold text-primary tracking-tight">New Release</span>
+</div>
+<h3 class="font-body text-xl font-bold text-on-surface mb-2">Advanced Structural Mechanics</h3>
+<p class="font-label text-xs text-on-surface-variant">A comprehensive guide to modern engineering principles.</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Categories Bento Grid -->
+<section class="py-24 px-12 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-body text-4xl text-on-background mb-4 font-bold">Browse by <span class="italic">Domain</span></h2>
+<p class="font-label text-on-surface-variant max-w-md">Our resources are meticulously categorized to help you find precisely what you need for your research.</p>
+</div>
+<button class="group flex items-center gap-2 font-label font-bold text-primary">
+                    View All Categories
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-[600px]">
+<!-- Website Category -->
+<div class="md:col-span-2 md:row-span-1 bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between hover:shadow-md transition-all cursor-pointer group">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-primary p-3 bg-primary-fixed rounded-xl group-hover:scale-110 transition-transform">language</span>
+<span class="font-label text-xs text-on-surface-variant font-bold uppercase tracking-widest">Websites</span>
+</div>
+<div>
+<h4 class="font-body text-2xl font-bold mb-2">Curated Portfolios</h4>
+<p class="font-label text-on-surface-variant text-sm">Interactive educational microsites and archives.</p>
+</div>
+</div>
+<!-- Materials Category -->
+<div class="md:col-span-1 md:row-span-2 bg-primary rounded-xl p-8 flex flex-col justify-between text-on-primary hover:shadow-xl transition-all cursor-pointer group relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl text-on-primary p-3 bg-white/10 rounded-xl mb-4 group-hover:scale-110 transition-transform">menu_book</span>
+<h4 class="font-body text-3xl font-bold mb-4">Study Materials</h4>
+<p class="font-label text-white/80 text-sm leading-relaxed">PDF guides, white papers, and academic manuscripts vetted by experts.</p>
+</div>
+<img class="absolute bottom-0 right-0 w-2/3 opacity-30 group-hover:scale-110 transition-transform duration-700" data-alt="Minimalist stack of white academic books on a blue textured background, clean shadows, scholarly feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaQUbkruP95yYtKYpCdLUoRAAiikbcTg_BYOD4IlbIRPC2e0OXeAz0JtXiMrGg4TVfyvnB3SBtl29NRHfw0wcJooEmEca4Yf0m2CCUmIVwM3cEFu3Ys46cy2_RrVcxIOMF7laVAf67yROmDLx1fHzQLZLOM-XVRc8CV24tX14HjNMICBGF1kEKIWpDHDZ-b38lJuvzwtbDfQyBIgVMQYvaEw1ATUL8l3RRI2XnuQG7EShi2w-MqTQ6GOsnw_14SXkqeKwfY3aLlmk"/>
+</div>
+<!-- Videos Category -->
+<div class="md:col-span-1 md:row-span-1 bg-tertiary-container rounded-xl p-8 flex flex-col justify-between text-on-tertiary-container hover:shadow-xl transition-all cursor-pointer group">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl p-3 bg-white/10 rounded-xl group-hover:rotate-12 transition-transform" data-weight="fill">play_circle</span>
+<span class="font-label text-xs font-bold uppercase tracking-widest opacity-70">Videos</span>
+</div>
+<h4 class="font-body text-xl font-bold">Video Tutorials</h4>
+</div>
+<!-- Downloads Category -->
+<div class="md:col-span-2 md:row-span-1 bg-surface-container-lowest rounded-xl p-8 flex items-center justify-between hover:shadow-md transition-all cursor-pointer group">
+<div class="max-w-[60%]">
+<h4 class="font-body text-2xl font-bold mb-2">Digital Downloads</h4>
+<p class="font-label text-on-surface-variant text-sm">Download templates, datasets, and high-res academic assets.</p>
+</div>
+<div class="p-6 bg-secondary-container rounded-full group-hover:rotate-45 transition-transform">
+<span class="material-symbols-outlined text-secondary text-3xl">download</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Resources -->
+<section class="py-24 px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-body text-4xl text-on-background font-bold mb-4">Featured Resources</h2>
+<div class="h-1 w-24 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Resource 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-lg transition-all group">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of a wooden desk with a notebook, fountain pen, and soft morning light, intellectual workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEID3cRGZES6BqDiDdgdGcK_JYaRVaEdOCNuLjJ6nuIzs3_mAtBpjfsDRu8oiZAsIIvWa3bEZjj57H-2ArKVLW1xCFD-x_ai-rUsBYODT6srLsJXXMz6hm-IJoaVj3LxejAe_WKt4Tsd260x-dFQbxBWURWOn-9NnhCpIm7RsZXLH2s_SVLJkVFHD2Rvq7_KB0q8orKabJ4zthiW5rtgSlyKHI66i4ltp4WDuod-4G43jVrrUSGD6BAQmrlYjdVKfPVb-lVUSOtgA"/>
+<div class="absolute top-4 left-4 py-1 px-3 bg-surface-container-lowest/80 backdrop-blur-md rounded-full text-[10px] font-bold uppercase tracking-tighter text-primary">Popular Study Guide</div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-bold py-0.5 px-2 bg-secondary-container text-on-secondary-container rounded">LITERATURE</span>
+<span class="text-[10px] font-bold py-0.5 px-2 bg-outline-variant/30 text-on-surface-variant rounded">PDF</span>
+</div>
+<h3 class="font-body text-xl font-bold text-on-surface mb-3 leading-tight group-hover:text-primary transition-colors">A Critical Analysis of Post-Modern Architecture</h3>
+<p class="font-label text-sm text-on-surface-variant line-clamp-2 mb-6">Exploring the intersection of structural utility and aesthetic deconstructionism in the late 20th century.</p>
+<button class="w-full py-3 hero-gradient text-on-primary rounded-full font-label text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 group-hover:shadow-lg transition-all">
+                            Download Now
+                            <span class="material-symbols-outlined text-sm">download</span>
+</button>
+</div>
+</div>
+<!-- Resource 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-lg transition-all group">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="High-tech laboratory equipment with glowing blue lights and glass tubes, futuristic research setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo30k5wCW9VjbvcWtozP5ktkcpe9W4PcmNF2dQydmeM8ou-x-5wnthS2ZNmXbCjtKAZ8H_KVewxllYbmUe5aOckKKYtZweZ1onAvbIkmJc5UhI7dt_lP1NtoJbQH2B1IcYeVv2M7U4ZKpskEi-Kq6H2UZLORKxFLZcalTC1XJpa6rsNvwaeybVDmhonhWVG5a-VDBPPQnbLT9eZeRW_UlfBpGD45I-w6moNMsw4OeeXQ2gKQxxtbXFZ4EYc-NATGI3uLXJrpMPXd8"/>
+<div class="absolute top-4 left-4 py-1 px-3 bg-surface-container-lowest/80 backdrop-blur-md rounded-full text-[10px] font-bold uppercase tracking-tighter text-primary">Resource of the Month</div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-bold py-0.5 px-2 bg-secondary-container text-on-secondary-container rounded">SCIENCE</span>
+<span class="text-[10px] font-bold py-0.5 px-2 bg-outline-variant/30 text-on-surface-variant rounded">DATASET</span>
+</div>
+<h3 class="font-body text-xl font-bold text-on-surface mb-3 leading-tight group-hover:text-primary transition-colors">Quantum Entanglement: Experimental Data</h3>
+<p class="font-label text-sm text-on-surface-variant line-clamp-2 mb-6">Raw datasets and observational notes from the 2024 subatomic collision cycles.</p>
+<button class="w-full py-3 hero-gradient text-on-primary rounded-full font-label text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 group-hover:shadow-lg transition-all">
+                            Download Now
+                            <span class="material-symbols-outlined text-sm">download</span>
+</button>
+</div>
+</div>
+<!-- Resource 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-lg transition-all group">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Clean minimal data visualization dashboard on a tablet, vibrant blue and orange charts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBWjCNF398-_-7Pa3p9xUcGWYQnr74GGVxfXlBtnpfh4OjyVO3e0mwcuMlH9oCk0DJUC1ICagE_KIqYq4kEhcKNRV3BZDNzbZzWllq9oQnkrKJ4r8VC-Hia86lvfTYN6ZktUbNSENncWwG1d-iS-NJy-NgEbku7IFSv_br6baGhsPZ7J53W7zUuQy31rFTUq6utfRs6iBIIGcU8L4V8Xa_bnKgbtrWs2sBe-2goFPyglhaJGIR0o-XKinw-RvoWivLjDPcgQJ_Xd8"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] font-bold py-0.5 px-2 bg-secondary-container text-on-secondary-container rounded">ECONOMICS</span>
+<span class="text-[10px] font-bold py-0.5 px-2 bg-outline-variant/30 text-on-surface-variant rounded">VIDEO</span>
+</div>
+<h3 class="font-body text-xl font-bold text-on-surface mb-3 leading-tight group-hover:text-primary transition-colors">The Microeconomics of Global Supply Chains</h3>
+<p class="font-label text-sm text-on-surface-variant line-clamp-2 mb-6">A 12-part cinematic lecture series exploring modern trade logistics.</p>
+<button class="w-full py-3 hero-gradient text-on-primary rounded-full font-label text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2 group-hover:shadow-lg transition-all">
+                            Watch Series
+                            <span class="material-symbols-outlined text-sm">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-12 bg-[#faf9fc] dark:bg-[#1a1b1e] border-t border-[#6a5188]/10 mt-20">
+<div class="flex flex-col items-center gap-6 w-full max-w-7xl mx-auto px-12">
+<div class="flex flex-col items-center">
+<span class="font-serif Newsreader text-2xl font-semibold italic text-[#6a5188] mb-2">aaarkee</span>
+<p class="font-sans Manrope text-xs uppercase tracking-widest text-[#625981]/60 dark:text-[#a6a0bb]/60">© 2024 AAARKEE Atelier. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-sans Manrope text-xs uppercase tracking-widest">
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Manifesto</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Resource Licensing</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Privacy</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>
+
+<!-- aaarkee Home Page (Lavender) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f4f3f6",
+                    "outline": "#7a7681",
+                    "on-primary-fixed-variant": "#523b70",
+                    "background": "#faf9fc",
+                    "on-primary-fixed": "#241045",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#eddcff",
+                    "on-secondary-fixed-variant": "#4a4559",
+                    "secondary-fixed": "#e7e0f1",
+                    "inverse-on-surface": "#f4f0f6",
+                    "outline-variant": "#ccc4d1",
+                    "primary": "#6a5188",
+                    "primary-fixed-dim": "#dacefd",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#494559",
+                    "primary-container": "#dacefd",
+                    "on-background": "#1d1b20",
+                    "tertiary-fixed-dim": "#ccc4d1",
+                    "on-tertiary-container": "#201a2a",
+                    "tertiary": "#8052a2",
+                    "surface-dim": "#ded8e0",
+                    "inverse-surface": "#322f35",
+                    "tertiary-container": "#f2daff",
+                    "inverse-primary": "#dacefd",
+                    "on-surface-variant": "#49454f",
+                    "secondary-fixed-dim": "#cac4d5",
+                    "surface-tint": "#6a5188",
+                    "surface": "#faf9fc",
+                    "surface-container-highest": "#e6e1e9",
+                    "on-surface": "#1d1b20",
+                    "on-secondary-fixed": "#1d192b",
+                    "secondary-container": "#e8def8",
+                    "secondary": "#625b71",
+                    "surface-container-high": "#f4f3f6",
+                    "on-primary-container": "#241045",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f7f2fa",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9fc",
+                    "on-secondary-container": "#1d192b",
+                    "surface-container": "#f0edf4",
+                    "on-tertiary-fixed": "#32134a",
+                    "surface-variant": "#e6e1e9",
+                    "on-error-container": "#410002",
+                    "plum": "#4c3b61",
+                    "lavender-deep": "#6a5188"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "xxl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Newsreader", "serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 20px 40px rgba(106, 81, 136, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-surface font-label text-on-surface">
+<!-- Shared Component: TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9fc]/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-serif italic text-[#6a5188]">aaarkee</span>
+<nav class="hidden md:flex items-center gap-8 font-serif font-medium tracking-tight Newsreader">
+<a class="text-[#6a5188] border-b-2 border-[#6a5188] pb-1 cursor-pointer transition-all active:scale-95" href="#">Study Materials</a>
+<a class="text-[#625981] hover:text-[#6a5188] cursor-pointer transition-all active:scale-95" href="#">Video Tutorials</a>
+<a class="text-[#625981] hover:text-[#6a5188] cursor-pointer transition-all active:scale-95" href="#">Categories</a>
+<a class="text-[#625981] hover:text-[#6a5188] cursor-pointer transition-all active:scale-95" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#625981] font-medium hover:text-[#6a5188] transition-all duration-300 px-4 py-2 cursor-pointer">Sign In</button>
+<button class="bg-[#6a5188] text-white px-6 py-2.5 rounded-full font-bold text-sm tracking-wide transform transition-transform active:scale-95 shadow-md">Join Now</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Editorial Section -->
+<div class="mb-16">
+<h1 class="font-body text-6xl text-on-surface mb-4 leading-tight">Curated <span class="italic text-plum">Knowledge</span> Atelier</h1>
+<p class="font-label text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+            Access a refined collection of scholarly assets, digital tools, and technical documentation designed for the modern academic journey.
+        </p>
+</div>
+<!-- Filter & Search Section -->
+<div class="flex flex-col md:flex-row gap-6 mb-12 items-center justify-between">
+<div class="relative w-full md:w-96 group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-6 py-4 bg-surface-container-high rounded-full font-label text-on-surface border-none focus:ring-0 focus:bg-surface-container-lowest transition-all duration-300 shadow-sm outline-variant/20 outline outline-1 group-focus-within:outline-primary/40" placeholder="Search for materials, authors, or topics..." type="text"/>
+</div>
+<div class="flex flex-wrap gap-3 items-center justify-start md:justify-end w-full">
+<span class="font-label font-bold text-xs uppercase tracking-widest text-on-surface-variant mr-2">Filter by Subject:</span>
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-bold text-xs tracking-tight transition-all">All Resources</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-xs tracking-tight hover:bg-primary-container hover:text-on-primary-container transition-all">Mathematics</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-xs tracking-tight hover:bg-primary-container hover:text-on-primary-container transition-all">Natural Sciences</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-xs tracking-tight hover:bg-primary-container hover:text-on-primary-container transition-all">Philosophy</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-xs tracking-tight hover:bg-primary-container hover:text-on-primary-container transition-all">Engineering</button>
+</div>
+</div>
+<!-- Resource Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Featured Resource (Asymmetric Layout) -->
+<div class="lg:col-span-8 group relative overflow-hidden rounded-xxl bg-surface-container-lowest p-8 flex flex-col md:flex-row gap-8 editorial-shadow hover:bg-primary-fixed transition-all duration-500 border border-primary/5">
+<div class="w-full md:w-1/2 overflow-hidden rounded-xl">
+<img class="w-full h-64 object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of vintage leather-bound books and a sleek modern tablet on a dark oak desk with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhVTKgyjl3EvedDsDvGOWih0VQB_YMcv7QqMDokvKc61bwRBDtQy-Ntw998Ur19WHEennyA3jez2eF-M9WHIRZLVZPnp2-n4Am_xcZNTTlIypWVHd9JC7GN-DmR_97v2m-kLuT5ECmEH8TqIKKotN6jq-IPu5lx9PKwx8zHbvg-Vpop5lBT_hy-1yxqrJ5jo1DssX_gpG2veIkaNHdoOQMsdlouM5KsbDqW8Oabw-D6sAXE3CRUqXgneI3e4XHZLJxC4Qi8c35uXM"/>
+</div>
+<div class="w-full md:w-1/2 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Featured</span>
+<span class="font-label text-xs text-on-surface-variant">Mathematics • 12.5 MB</span>
+</div>
+<h3 class="font-body text-3xl font-bold text-on-surface mb-3 leading-snug">Advanced Calculus: The Modern Theory of Limits</h3>
+<p class="font-label text-on-surface-variant leading-relaxed text-sm">
+                        A comprehensive guide covering multivariable integration and vector analysis with illustrated examples from practical physics.
+                    </p>
+</div>
+<div class="mt-6">
+<button class="flex items-center gap-2 bg-primary text-on-primary px-8 py-3 rounded-full font-bold text-xs uppercase tracking-wider shadow-md hover:bg-plum transition-all active:scale-95">
+<span class="material-symbols-outlined text-base">download</span>
+                        Download PDF
+                    </button>
+</div>
+</div>
+</div>
+<!-- Side Card -->
+<div class="lg:col-span-4 bg-surface-container-low rounded-xxl p-8 flex flex-col justify-between shadow-sm border border-primary/5">
+<div>
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">lightbulb</span>
+<h3 class="font-body text-2xl font-semibold mb-3">Resource Contributions</h3>
+<p class="font-label text-sm text-on-surface-variant leading-relaxed">
+                    Join our atelier by sharing your own scholarly materials. Help expand our collective library.
+                </p>
+</div>
+<button class="mt-8 text-primary font-bold text-sm flex items-center gap-2 hover:gap-4 transition-all">
+                Learn more about licensing
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- List of Resources (Editorial Pattern) -->
+<div class="lg:col-span-12 space-y-4 mt-8">
+<!-- Resource Item 1 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 bg-surface-container-lowest rounded-xxl hover:shadow-lg transition-all duration-300 border border-primary/5 group">
+<div class="w-16 h-16 rounded-xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl">language</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-1">
+<span class="font-label text-[10px] font-bold text-primary uppercase tracking-widest">External Link</span>
+<span class="text-on-surface-variant text-xs opacity-50">•</span>
+<span class="font-label text-xs text-on-surface-variant">Philosophy • Open Access</span>
+</div>
+<h4 class="font-body text-xl font-bold text-on-surface group-hover:text-primary transition-colors">The Stanford Encyclopedia of Philosophy</h4>
+<p class="font-label text-sm text-on-surface-variant">A dynamic, peer-reviewed reference work for the philosophical sciences.</p>
+</div>
+<div class="shrink-0 w-full md:w-auto mt-4 md:mt-0">
+<button class="w-full md:w-auto flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-secondary-fixed transition-all active:scale-95">
+<span class="material-symbols-outlined text-base">open_in_new</span>
+                        Visit Site
+                    </button>
+</div>
+</div>
+<!-- Resource Item 2 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 bg-surface-container-lowest rounded-xxl hover:shadow-lg transition-all duration-300 border border-primary/5 group">
+<div class="w-16 h-16 rounded-xl bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-1">
+<span class="font-label text-[10px] font-bold text-primary uppercase tracking-widest">Source Code</span>
+<span class="text-on-surface-variant text-xs opacity-50">•</span>
+<span class="font-label text-xs text-on-surface-variant">Engineering • 45 KB</span>
+</div>
+<h4 class="font-body text-xl font-bold text-on-surface group-hover:text-primary transition-colors">Finite Element Analysis Templates</h4>
+<p class="font-label text-sm text-on-surface-variant">Optimized Python scripts for structural stress-strain modeling and visualization.</p>
+</div>
+<div class="shrink-0 w-full md:w-auto mt-4 md:mt-0">
+<button class="w-full md:w-auto flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-plum transition-all active:scale-95">
+<span class="material-symbols-outlined text-base">download</span>
+                        Download Scripts
+                    </button>
+</div>
+</div>
+<!-- Resource Item 3 -->
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 bg-surface-container-lowest rounded-xxl hover:shadow-lg transition-all duration-300 border border-primary/5 group">
+<div class="w-16 h-16 rounded-xl bg-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-container text-3xl">menu_book</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-3 mb-1">
+<span class="font-label text-[10px] font-bold text-tertiary uppercase tracking-widest">Textbook</span>
+<span class="text-on-surface-variant text-xs opacity-50">•</span>
+<span class="font-label text-xs text-on-surface-variant">Natural Sciences • 4.2 MB</span>
+</div>
+<h4 class="font-body text-xl font-bold text-on-surface group-hover:text-tertiary transition-colors">Evolutionary Biology Essentials</h4>
+<p class="font-label text-sm text-on-surface-variant">Introduction to genetic drift, natural selection, and modern synthesis.</p>
+</div>
+<div class="shrink-0 w-full md:w-auto mt-4 md:mt-0">
+<button class="w-full md:w-auto flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-plum transition-all active:scale-95">
+<span class="material-symbols-outlined text-base">download</span>
+                        Download PDF
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-[#faf9fc] w-full py-12 border-t border-[#6a5188]/10 mt-20">
+<div class="flex flex-col items-center gap-6 w-full mt-auto max-w-7xl mx-auto">
+<div class="flex flex-col items-center gap-2">
+<span class="font-serif Newsreader italic text-xl text-[#6a5188]">aaarkee</span>
+<p class="font-sans Manrope text-xs uppercase tracking-widest text-[#625981]/60">© 2024 AAARKEE Atelier. All Rights Reserved.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-8 font-sans Manrope text-xs uppercase tracking-widest text-[#625981]/60">
+<a class="hover:text-[#6a5188] transition-colors duration-300" href="#">Manifesto</a>
+<a class="hover:text-[#6a5188] transition-colors duration-300" href="#">Privacy</a>
+<a class="hover:text-[#6a5188] transition-colors duration-300" href="#">Terms</a>
+<a class="hover:text-[#6a5188] transition-colors duration-300" href="#">Contact</a>
+</nav>
+</div>
+</footer>
+</body></html>
+
+<!-- Resource Library (Lavender) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mock Tests | aaarkee Academic Atelier</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#001b3d",
+                        "on-error": "#ffffff",
+                        "primary": "#00488d",
+                        "secondary-container": "#d3e1f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#191c21",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "surface-container-low": "#f2f3fb",
+                        "on-secondary-fixed-variant": "#3b4858",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed": "#0f1c2b",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-tint": "#005db5",
+                        "tertiary-fixed": "#ffdbcb",
+                        "surface": "#f9f9ff",
+                        "tertiary": "#7b3200",
+                        "surface-container-high": "#e7e8f0",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#783100",
+                        "on-primary-fixed-variant": "#00468b",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d8dae2",
+                        "outline-variant": "#c2c6d4",
+                        "background": "#f9f9ff",
+                        "on-tertiary-container": "#ffd1bc",
+                        "secondary-fixed-dim": "#bac8db",
+                        "surface-container-highest": "#e1e2ea",
+                        "inverse-on-surface": "#eff0f8",
+                        "on-surface-variant": "#424752",
+                        "on-primary-container": "#cadcff",
+                        "surface-container": "#ecedf6",
+                        "on-tertiary-fixed": "#341100",
+                        "surface-variant": "#e1e2ea",
+                        "inverse-primary": "#a8c8ff",
+                        "tertiary-container": "#a04401",
+                        "secondary": "#525f70",
+                        "inverse-surface": "#2e3036",
+                        "primary-fixed-dim": "#a8c8ff",
+                        "on-surface": "#191c21",
+                        "on-secondary-container": "#576475",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#005fb8",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#727783",
+                        "secondary-fixed": "#d6e4f8",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Newsreader", "serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Newsreader', serif; background-color: #f9f9ff; }
+        .font-manrope { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f2f3fb]/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(25,28,33,0.06)] flex justify-between items-center px-8 h-20 w-full max-w-none">
+<div class="text-2xl font-bold tracking-tight text-[#00488d] dark:text-[#005fb8] font-manrope">aaarkee</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-medium font-manrope hover:text-[#005fb8] transition-colors duration-300" href="#">Commerce</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-manrope hover:text-[#005fb8] transition-colors duration-300" href="#">CUET</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-manrope hover:text-[#005fb8] transition-colors duration-300" href="#">CA</a>
+<a class="text-[#00488d] dark:text-[#005fb8] font-bold border-b-2 border-[#00488d] pb-1 font-manrope" href="#">My Tests</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#00488d] font-manrope font-semibold px-4 py-2 hover:bg-primary-fixed rounded-lg transition-all scale-98 active:scale-95">Login</button>
+<button class="bg-primary text-on-primary font-manrope font-bold px-6 py-2.5 rounded-full shadow-lg hover:shadow-primary/20 transition-all scale-98 active:scale-95">Sign Up</button>
+</div>
+</nav>
+<div class="flex pt-20 min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col py-8 gap-4 h-[calc(100vh-5rem)] w-64 bg-[#f9f9ff] dark:bg-slate-950 sticky top-20">
+<div class="px-6 mb-6">
+<h3 class="font-manrope text-xs font-bold uppercase tracking-widest text-primary/60">Academic Atelier</h3>
+<h2 class="font-manrope text-lg font-extrabold text-on-background">Test Categories</h2>
+</div>
+<nav class="flex flex-col gap-1 pr-4">
+<a class="flex items-center gap-3 py-3 px-6 text-slate-500 hover:translate-x-1 transition-all rounded-r-full font-manrope" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span>Economics</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-6 text-slate-500 hover:translate-x-1 transition-all rounded-r-full font-manrope" href="#">
+<span class="material-symbols-outlined" data-icon="corporate_fare">corporate_fare</span>
+<span>Business</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-6 text-slate-500 hover:translate-x-1 transition-all rounded-r-full font-manrope" href="#">
+<span class="material-symbols-outlined" data-icon="functions">functions</span>
+<span>Maths</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-6 text-slate-500 hover:translate-x-1 transition-all rounded-r-full font-manrope" href="#">
+<span class="material-symbols-outlined" data-icon="calculate">calculate</span>
+<span>Accounts</span>
+</a>
+<a class="flex items-center gap-3 py-3 px-6 text-slate-500 hover:translate-x-1 transition-all rounded-r-full font-manrope" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span>GAT</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 px-4 md:px-12 py-12 max-w-7xl mx-auto">
+<!-- Hero Header -->
+<header class="mb-16 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary/10 text-tertiary font-manrope text-xs font-bold tracking-widest uppercase">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                    Premium Mock Exams
+                </div>
+<h1 class="text-5xl md:text-6xl font-body font-bold text-on-background leading-tight">Master Your Future with <span class="text-primary italic">Expert-Led</span> Assessments</h1>
+<p class="text-on-surface-variant font-body text-xl max-w-2xl">Tailored mock tests designed for high-performance academic mastery. Choose your stream and validate your knowledge.</p>
+</header>
+<!-- Commerce Stream Section -->
+<section class="mb-20">
+<div class="flex items-end justify-between mb-8">
+<div>
+<h2 class="text-3xl font-body font-bold text-on-background">Commerce Stream</h2>
+<div class="h-1 w-12 bg-primary mt-2 rounded-full"></div>
+</div>
+<span class="text-on-surface-variant font-manrope text-sm font-semibold">12 Tests Available</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Economics Card -->
+<div class="group bg-surface-container-lowest rounded-3xl p-8 flex flex-col justify-between hover:bg-primary-fixed transition-all duration-300 shadow-[0px_20px_40px_rgba(25,28,33,0.06)] h-80">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined p-3 bg-secondary-container text-primary rounded-2xl" data-icon="trending_up">trending_up</span>
+<span class="font-manrope text-[0.75rem] font-bold text-outline uppercase tracking-wider">Intermediate</span>
+</div>
+<h3 class="font-body text-2xl font-bold mb-2">Advanced Macro Economics</h3>
+<p class="text-on-surface-variant text-sm font-manrope">Fiscal Policy, Money &amp; Banking, and National Income Accounting.</p>
+</div>
+<a class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-manrope text-[0.75rem] font-bold tracking-widest uppercase py-4 rounded-full flex items-center justify-center gap-2 hover:translate-y-[-2px] active:scale-95 transition-all" href="https://forms.google.com" target="_blank">
+                            Take Mock Test
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Accounts Card -->
+<div class="group bg-surface-container-lowest rounded-3xl p-8 flex flex-col justify-between hover:bg-primary-fixed transition-all duration-300 shadow-[0px_20px_40px_rgba(25,28,33,0.06)] h-80">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined p-3 bg-secondary-container text-primary rounded-2xl" data-icon="calculate">calculate</span>
+<span class="font-manrope text-[0.75rem] font-bold text-outline uppercase tracking-wider">Expert</span>
+</div>
+<h3 class="font-body text-2xl font-bold mb-2">Corporate Accounting</h3>
+<p class="text-on-surface-variant text-sm font-manrope">Focus on Issue of Shares, Debentures, and Financial Statement Analysis.</p>
+</div>
+<a class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-manrope text-[0.75rem] font-bold tracking-widest uppercase py-4 rounded-full flex items-center justify-center gap-2 hover:translate-y-[-2px] active:scale-95 transition-all" href="https://forms.google.com" target="_blank">
+                            Take Mock Test
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Business Studies Card -->
+<div class="group bg-surface-container-lowest rounded-3xl p-8 flex flex-col justify-between hover:bg-primary-fixed transition-all duration-300 shadow-[0px_20px_40px_rgba(25,28,33,0.06)] h-80">
+<div>
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined p-3 bg-secondary-container text-primary rounded-2xl" data-icon="corporate_fare">corporate_fare</span>
+<span class="font-manrope text-[0.75rem] font-bold text-outline uppercase tracking-wider">Foundational</span>
+</div>
+<h3 class="font-body text-2xl font-bold mb-2">Business Management</h3>
+<p class="text-on-surface-variant text-sm font-manrope">Principles of Management, Planning, and Human Resource strategy.</p>
+</div>
+<a class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-manrope text-[0.75rem] font-bold tracking-widest uppercase py-4 rounded-full flex items-center justify-center gap-2 hover:translate-y-[-2px] active:scale-95 transition-all" href="https://forms.google.com" target="_blank">
+                            Take Mock Test
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- CUET Section - Bento Grid Style -->
+<section class="mb-20 bg-surface-container-low rounded-[2.5rem] p-8 md:p-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative z-10 mb-12">
+<h2 class="text-4xl font-body font-bold text-on-background mb-4">CUET (Common University Entrance Test)</h2>
+<p class="text-on-surface-variant font-body text-lg max-w-xl">Preparation tests for Undergraduate admissions in India's top central universities.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative z-10">
+<!-- GAT - Feature Card -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<span class="font-manrope text-[0.75rem] font-extrabold text-tertiary mb-2 block uppercase tracking-widest">Section III</span>
+<h3 class="text-3xl font-body font-bold text-on-background mb-4">GAT: General Ability Test</h3>
+<p class="text-on-surface-variant mb-8 font-manrope leading-relaxed">Comprehensive coverage of Quantitative Aptitude, Logical Reasoning, Current Affairs, and General Knowledge modules.</p>
+</div>
+<a class="self-start inline-flex items-center gap-4 bg-primary text-on-primary font-manrope font-bold py-4 px-10 rounded-full transition-transform hover:scale-105 active:scale-95 shadow-xl shadow-primary/20" href="https://forms.google.com" target="_blank">
+                            Take General Test
+                            <span class="material-symbols-outlined">psychology</span>
+</a>
+</div>
+<!-- Math Card -->
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/10 group hover:bg-on-primary-fixed transition-colors duration-500">
+<div class="mb-8">
+<span class="material-symbols-outlined text-primary group-hover:text-primary-fixed text-4xl mb-6 block" data-icon="functions">functions</span>
+<h4 class="text-2xl font-body font-bold text-on-background group-hover:text-on-primary mb-2">Core Math</h4>
+<p class="text-on-surface-variant group-hover:text-primary-fixed/70 text-sm font-manrope">Calculus, Algebra, and Geometry focus.</p>
+</div>
+<a class="font-manrope text-xs font-bold text-primary group-hover:text-white uppercase tracking-tighter flex items-center gap-2" href="https://forms.google.com" target="_blank">
+                            Explore <span class="material-symbols-outlined text-sm">trending_flat</span>
+</a>
+</div>
+<!-- English Card -->
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/10 group hover:bg-on-primary-fixed transition-colors duration-500">
+<div class="mb-8">
+<span class="material-symbols-outlined text-primary group-hover:text-primary-fixed text-4xl mb-6 block" data-icon="translate">translate</span>
+<h4 class="text-2xl font-body font-bold text-on-background group-hover:text-on-primary mb-2">Verbal Ability</h4>
+<p class="text-on-surface-variant group-hover:text-primary-fixed/70 text-sm font-manrope">Reading comprehension and vocabulary.</p>
+</div>
+<a class="font-manrope text-xs font-bold text-primary group-hover:text-white uppercase tracking-tighter flex items-center gap-2" href="https://forms.google.com" target="_blank">
+                            Explore <span class="material-symbols-outlined text-sm">trending_flat</span>
+</a>
+</div>
+</div>
+</section>
+<!-- CA Courses Section -->
+<section class="mb-24">
+<div class="mb-12">
+<h2 class="text-3xl font-body font-bold text-on-background">CA Professional Courses</h2>
+<p class="text-on-surface-variant font-body">Rigorous testing environments for CA Foundation and Intermediate candidates.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Image Card 1 -->
+<div class="flex flex-col md:flex-row bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-lg group">
+<div class="md:w-1/2 overflow-hidden">
+<img alt="Academic success" class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of a student writing in a leather-bound notebook with high-quality fountain pen on a mahogany desk with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmr9ohNTZhCS5uOqDl8av5ScJ8D1lxA52yRdyI7YSWzxqXhS_C8cJOV_HFaqOdoBl7QOqOL8f-liswPpxaa3lkwTptjc9Ny0E5JcXlVGZ3p-5UQWWdB_I4YcRyD0WzmLrZgHSh_6ox-8tbbPXPgZu8SDmpL-KuaJRS2u8Cm8D7fBTEFKO5c3CDb19MIQGrovhtcXHs7Xvm1H2ROcvuBVj9PUNM82hma3KObTwU5IgPIVP4Zak_V_B_u8wZxG9UJrczrpbvFthRBNM"/>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<h4 class="font-body text-2xl font-bold text-on-background mb-3">CA Foundation Composite</h4>
+<p class="text-on-surface-variant font-manrope text-sm leading-relaxed mb-6">Full-length paper covering Law, Mathematics, and Economics fundamentals.</p>
+</div>
+<a class="bg-primary text-on-primary py-3 px-6 rounded-full font-manrope text-[0.75rem] font-bold text-center uppercase tracking-widest hover:bg-primary-container transition-colors" href="https://forms.google.com" target="_blank">Start Foundation Exam</a>
+</div>
+</div>
+<!-- Image Card 2 -->
+<div class="flex flex-col md:flex-row bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-lg group">
+<div class="md:w-1/2 overflow-hidden">
+<img alt="Professional workspace" class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Modern law library with floor-to-ceiling bookshelves and large arched windows letting in soft natural light on a study table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk7za_qSpWWzrgoLnpNr75lgnzodub1OeGPPbjqGe4-e4xigh6_wMvYdD3qo28ZGEoj5jUgTUHYJhzuIeMqO5-ENnJVEuLoYq6YNmgGx_yQL7iMutgsaNX0XTUBbZI6MLQOJ43O9rACmEFrEklPl0L7K8A9AhHqREFPmixCCVK2mYC-5_5tEYvoITcwbtXzrPDCOz9QPRV5Re9P7nxpb-bjdQ7gOdjMYCQffratt0Ll8O7skDXQQOPssTS5-hYekuln2k1N4AIPQ8"/>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<h4 class="font-body text-2xl font-bold text-on-background mb-3">Intermediate Group I</h4>
+<p class="text-on-surface-variant font-manrope text-sm leading-relaxed mb-6">Taxation, Costing, and Advanced Accounting intensive mock sessions.</p>
+</div>
+<a class="bg-primary text-on-primary py-3 px-6 rounded-full font-manrope text-[0.75rem] font-bold text-center uppercase tracking-widest hover:bg-primary-container transition-colors" href="https://forms.google.com" target="_blank">Start Inter Exam</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-[#f2f3fb] dark:bg-slate-900 w-full py-12 px-8 flex flex-col items-center gap-6">
+<div class="text-lg font-bold text-[#00488d] font-manrope">aaarkee Academic Atelier</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 font-manrope text-[0.75rem] opacity-80 hover:opacity-100 hover:text-primary transition-opacity" href="#">Privacy Policy</a>
+<a class="text-slate-500 font-manrope text-[0.75rem] opacity-80 hover:opacity-100 hover:text-primary transition-opacity" href="#">Terms of Service</a>
+<a class="text-slate-500 font-manrope text-[0.75rem] opacity-80 hover:opacity-100 hover:text-primary transition-opacity" href="#">Help Center</a>
+<a class="text-slate-500 font-manrope text-[0.75rem] opacity-80 hover:opacity-100 hover:text-primary transition-opacity" href="#">Contact Support</a>
+</div>
+<div class="text-slate-500 font-manrope text-[0.75rem]">© 2024 aaarkee Academic Atelier. All rights reserved.</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container-low backdrop-blur-xl shadow-inner h-20 flex items-center justify-around px-4 z-50">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-manrope text-[0.65rem] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">quiz</span>
+<span class="font-manrope text-[0.65rem] font-bold">Tests</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-manrope text-[0.65rem] font-bold">Courses</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-manrope text-[0.65rem] font-bold">Profile</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Mock Test Center -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Download Center | AAARKEE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:ital,wght@0,400;0,600;0,700;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f2e7ff",
+                    "outline": "#7a757f",
+                    "on-primary-fixed-variant": "#513974",
+                    "background": "#faf9fc",
+                    "on-primary-fixed": "#24005a",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#ecd9ff",
+                    "on-secondary-fixed-variant": "#4a4458",
+                    "secondary-fixed": "#e8def8",
+                    "inverse-on-surface": "#f5eff4",
+                    "outline-variant": "#cbc4cf",
+                    "primary": "#6a5188",
+                    "primary-fixed-dim": "#d6baff",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#633b48",
+                    "primary-container": "#ecd9ff",
+                    "on-background": "#1d1b1e",
+                    "tertiary-fixed-dim": "#efb8c8",
+                    "on-tertiary-container": "#31101d",
+                    "tertiary": "#7d5260",
+                    "surface-dim": "#ded8e0",
+                    "inverse-surface": "#322f33",
+                    "tertiary-container": "#ffd9e2",
+                    "inverse-primary": "#d6baff",
+                    "on-surface-variant": "#49454f",
+                    "secondary-fixed-dim": "#ccc2db",
+                    "surface-tint": "#6a5188",
+                    "surface": "#faf9fc",
+                    "surface-container-highest": "#e6e1e5",
+                    "on-surface": "#1d1b1e",
+                    "on-secondary-fixed": "#1d192b",
+                    "secondary-container": "#e8def8",
+                    "secondary": "#625b71",
+                    "surface-container-high": "#ebe6e9",
+                    "on-primary-container": "#24005a",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f7f2f7",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9fc",
+                    "on-secondary-container": "#1e192b",
+                    "surface-container": "#f1ecf0",
+                    "on-tertiary-fixed": "#31101d",
+                    "surface-variant": "#e7e0eb",
+                    "on-error-container": "#410002"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Newsreader"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+      }
+      .bg-primary-gradient {
+        background: linear-gradient(135deg, #6a5188 0%, #8b71af 100%);
+      }
+      .font-serif { font-family: 'Newsreader', serif; }
+      .font-sans { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface font-sans text-on-surface selection:bg-primary-fixed">
+<!-- TopNavBar Component from DataStore -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9fc]/80 dark:bg-[#1a1b1e]/80 backdrop-blur-md shadow-sm dark:shadow-none bg-gradient-to-b from-[#faf9fc] to-transparent">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif italic text-[#6a5188] dark:text-[#dacefd]">AAARKEE</div>
+<div class="hidden md:flex items-center gap-8 font-serif font-medium tracking-tight Newsreader">
+<a class="text-[#6a5188] dark:text-[#dacefd] border-b-2 border-[#6a5188] pb-1 transition-all duration-300" href="#">Archives</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300" href="#">Collections</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300" href="#">Journal</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300" href="#">Studio</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#625981] font-medium px-4 py-2 cursor-pointer transition-all active:scale-95">Sign In</button>
+<button class="bg-primary-gradient text-white px-8 py-2.5 rounded-full font-bold text-sm tracking-wide shadow-md cursor-pointer transition-all active:scale-95">Curate</button>
+</div>
+</div>
+</nav>
+<main class="pt-40 pb-24 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<header class="mb-20 text-center md:text-left">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-[10px] font-bold tracking-[0.2em] uppercase mb-4">Resource Library</span>
+<h1 class="font-serif text-5xl md:text-6xl font-bold text-on-surface leading-tight mb-6">The Download Center</h1>
+<p class="font-serif text-xl text-on-surface-variant leading-relaxed">Curated academic assets for deeper mastery. Every guide, cheat sheet, and template has been refined through the Academic Atelier principles.</p>
+</div>
+<!-- Search Bar Component -->
+<div class="w-full md:w-96">
+<div class="relative group">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none text-[#6a5188]">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<input class="w-full pl-14 pr-6 py-4 rounded-full bg-surface-container-high border-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-[#6a5188]/20 transition-all duration-300 font-sans placeholder:text-on-surface-variant/40" placeholder="Search archives..." type="text"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Filter Section -->
+<div class="flex flex-wrap gap-3 mb-12">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-bold text-xs uppercase tracking-widest">All Resources</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors font-bold text-xs uppercase tracking-widest">PDF Guides</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors font-bold text-xs uppercase tracking-widest">Cheat Sheets</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors font-bold text-xs uppercase tracking-widest">Study Notes</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors font-bold text-xs uppercase tracking-widest">Case Studies</button>
+</div>
+<!-- Resources Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<article class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-[0px_20px_40px_rgba(106,81,136,0.08)] flex flex-col h-full border border-outline-variant/10">
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="description">description</span>
+</div>
+<span class="font-sans text-[10px] font-bold text-primary tracking-[0.15em] px-3 py-1 bg-primary-fixed rounded-full uppercase">PDF GUIDE</span>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-3 leading-snug">Advanced Macroeconomics: The Debt Cycle Analysis</h3>
+<p class="font-serif text-on-surface-variant text-lg mb-8 flex-grow">A comprehensive 45-page deep dive into sovereign debt cycles and fiscal sustainability in modern emerging markets.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="database">database</span>
+<span class="font-sans text-xs font-medium uppercase tracking-wider">12.4 MB</span>
+</div>
+<button class="bg-primary-gradient text-white px-5 py-2.5 rounded-full font-bold text-[10px] tracking-widest flex items-center gap-2 group/btn active:scale-95 transition-transform uppercase">
+                        DOWNLOAD
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-y-0.5 transition-transform" data-icon="download">download</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-[0px_20px_40px_rgba(106,81,136,0.08)] flex flex-col h-full border border-outline-variant/10">
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="summarize">summarize</span>
+</div>
+<span class="font-sans text-[10px] font-bold text-secondary tracking-[0.15em] px-3 py-1 bg-secondary-fixed rounded-full uppercase">CHEAT SHEET</span>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-3 leading-snug">Organic Chemistry: Synthesis &amp; Reaction Pathways</h3>
+<p class="font-serif text-on-surface-variant text-lg mb-8 flex-grow">Visual map of functional group interconversions and core mechanistic patterns for rapid pre-exam review.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="database">database</span>
+<span class="font-sans text-xs font-medium uppercase tracking-wider">4.8 MB</span>
+</div>
+<button class="bg-primary-gradient text-white px-5 py-2.5 rounded-full font-bold text-[10px] tracking-widest flex items-center gap-2 group/btn active:scale-95 transition-transform uppercase">
+                        DOWNLOAD
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-y-0.5 transition-transform" data-icon="download">download</span>
+</button>
+</div>
+</article>
+<!-- Card 3 (Feature Highlight) -->
+<article class="lg:row-span-2 group overflow-hidden relative bg-surface-container-lowest rounded-xl transition-all duration-300 hover:shadow-[0px_20px_40px_rgba(106,81,136,0.08)] flex flex-col h-full border border-outline-variant/10">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuGI047plYX8NKp5XTjBJObRESPGpgJ2B1RxrTC2MF98EB_O8QgFHMgesRqCXCmqLIY3ZUxDc8b_9Keuc4j4mcrmTW9J522edZ4qZwFVav9CpU93HDnZmhBA1r1x1dUhvMlE2qxhEhMnIEm3nlJVTVtsDwNjH95AZ_IJSxGixglfHJu5FkR-cetKQJJnlR91YHM7oFkdxBlmWwZKXbAP0RLcvyH4Or9nXEmJiZn316bZ26whnChomf2umOPR5_4gfUCwIQcwBwnpk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#24005a]/90 to-transparent"></div>
+<div class="absolute bottom-6 left-8">
+<span class="px-3 py-1 rounded bg-[#dacefd] text-[#24005a] text-[10px] font-bold tracking-[0.2em] uppercase mb-2 inline-block">PREMIUM BUNDLE</span>
+<h4 class="font-serif text-2xl text-white font-bold italic">The Scholars Toolkit 2024</h4>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<p class="font-serif text-on-surface-variant text-lg mb-8">Access the complete archive of lecture transcripts and annotated research papers from the Autumn Semester Seminar series.</p>
+<ul class="space-y-4 mb-10 font-sans text-sm text-on-surface">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+                            24 Exclusive PDF Modules
+                        </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+                            Interactive Review Exercises
+                        </li>
+</ul>
+<div class="mt-auto">
+<button class="w-full bg-primary-gradient text-white py-4 rounded-full font-bold text-xs tracking-[0.2em] flex items-center justify-center gap-3 active:scale-95 transition-transform uppercase">
+                            UNLOCK FULL ARCHIVE
+                            <span class="material-symbols-outlined text-lg" data-icon="lock_open">lock_open</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-[0px_20px_40px_rgba(106,81,136,0.08)] flex flex-col h-full border border-outline-variant/10">
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl" data-icon="edit_note">edit_note</span>
+</div>
+<span class="font-sans text-[10px] font-bold text-tertiary tracking-[0.15em] px-3 py-1 bg-tertiary-fixed rounded-full uppercase">STUDY NOTES</span>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-3 leading-snug">Linguistics: Phonology &amp; Syntax Fundamentals</h3>
+<p class="font-serif text-on-surface-variant text-lg mb-8 flex-grow">Refined notes covering generative grammar, phonetic transcription, and cross-linguistic syntactic variation.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="database">database</span>
+<span class="font-sans text-xs font-medium uppercase tracking-wider">8.1 MB</span>
+</div>
+<button class="bg-primary-gradient text-white px-5 py-2.5 rounded-full font-bold text-[10px] tracking-widest flex items-center gap-2 group/btn active:scale-95 transition-transform uppercase">
+                        DOWNLOAD
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-y-0.5 transition-transform" data-icon="download">download</span>
+</button>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group bg-surface-container-lowest rounded-xl p-8 transition-all duration-300 hover:shadow-[0px_20px_40px_rgba(106,81,136,0.08)] flex flex-col h-full border border-outline-variant/10">
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 rounded-2xl bg-[#f2e7ff] flex items-center justify-center text-[#6a5188]">
+<span class="material-symbols-outlined text-3xl" data-icon="architecture">architecture</span>
+</div>
+<span class="font-sans text-[10px] font-bold text-[#6a5188] tracking-[0.15em] px-3 py-1 bg-[#f2e7ff] rounded-full uppercase">BLUEPRINT</span>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-3 leading-snug">Research Methodology: Thesis Structural Design</h3>
+<p class="font-serif text-on-surface-variant text-lg mb-8 flex-grow">A architectural blueprint for structuring long-form academic research, from literature review to discussion.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg" data-icon="database">database</span>
+<span class="font-sans text-xs font-medium uppercase tracking-wider">2.3 MB</span>
+</div>
+<button class="bg-primary-gradient text-white px-5 py-2.5 rounded-full font-bold text-[10px] tracking-widest flex items-center gap-2 group/btn active:scale-95 transition-transform uppercase">
+                        DOWNLOAD
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-y-0.5 transition-transform" data-icon="download">download</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-24 flex justify-center">
+<button class="group flex flex-col items-center gap-4 text-on-surface font-bold text-[10px] tracking-[0.3em] uppercase hover:text-primary transition-colors">
+                VIEW MORE RESOURCES
+                <span class="material-symbols-outlined transition-transform group-hover:translate-y-1 text-primary" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Footer Component from DataStore -->
+<footer class="w-full py-12 border-t border-[#6a5188]/10 bg-[#f4f3f6] dark:bg-[#1a1b1e] mt-auto">
+<div class="flex flex-col items-center gap-6 w-full max-w-7xl mx-auto">
+<div class="font-serif Newsreader italic text-xl text-[#6a5188]">AAARKEE Atelier</div>
+<div class="flex flex-wrap justify-center gap-8 font-sans Manrope text-xs uppercase tracking-widest">
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Manifesto</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Privacy</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Terms</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Contact</a>
+</div>
+<div class="font-sans Manrope text-xs uppercase tracking-widest text-[#625981]/40">© 2024 AAARKEE Atelier. All Rights Reserved.</div>
+</div>
+</footer>
+</body></html>
+
+<!-- Download Center (Lavender) -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f4f3f6",
+                    "outline": "#787680",
+                    "on-primary-fixed-variant": "#523c70",
+                    "background": "#faf9fc",
+                    "on-primary-fixed": "#251441",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-fixed-variant": "#49454f",
+                    "secondary-fixed": "#e8def8",
+                    "inverse-on-surface": "#f4eff4",
+                    "outline-variant": "#c9c5d0",
+                    "primary": "#6a5188",
+                    "primary-fixed-dim": "#dacefd",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#49454f",
+                    "primary-container": "#dacefd",
+                    "on-background": "#1d1b20",
+                    "tertiary-fixed-dim": "#e8def8",
+                    "on-tertiary-container": "#1d192b",
+                    "tertiary": "#7d5260",
+                    "surface-dim": "#ded8e1",
+                    "inverse-surface": "#322f35",
+                    "tertiary-container": "#ffd8e4",
+                    "inverse-primary": "#dacefd",
+                    "on-surface-variant": "#49454f",
+                    "secondary-fixed-dim": "#ccc2dc",
+                    "surface-tint": "#6a5188",
+                    "surface": "#faf9fc",
+                    "surface-container-highest": "#e6e1e5",
+                    "on-surface": "#1d1b20",
+                    "on-secondary-fixed": "#1d192b",
+                    "secondary-container": "#e8def8",
+                    "secondary": "#625b71",
+                    "surface-container-high": "#ece6f0",
+                    "on-primary-container": "#21005d",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-low": "#f7f2fa",
+                    "error-container": "#f9dedc",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9fc",
+                    "on-secondary-container": "#1d192b",
+                    "surface-container": "#f3edf7",
+                    "on-tertiary-fixed": "#31111d",
+                    "surface-variant": "#e7e0eb",
+                    "on-error-container": "#410002"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Newsreader"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background-color: rgba(250, 249, 252, 0.8);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-label text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 glass-header shadow-sm dark:shadow-none bg-gradient-to-b from-[#faf9fc] to-transparent">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold italic text-[#6a5188] dark:text-[#dacefd] Newsreader">aaarkee</div>
+<div class="hidden md:flex items-center gap-10 font-serif font-medium tracking-tight Newsreader">
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300 transform active:scale-95" href="#">Archives</a>
+<a class="text-[#6a5188] dark:text-[#dacefd] border-b-2 border-[#6a5188] pb-1 hover:opacity-80 transition-opacity duration-300 transform active:scale-95" href="#">Collections</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300 transform active:scale-95" href="#">Journal</a>
+<a class="text-[#625981] dark:text-[#a6a0bb] hover:text-[#6a5188] transition-opacity duration-300 transform active:scale-95" href="#">Studio</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-[#625981] font-semibold hover:text-[#6a5188] transition-colors">Sign In</button>
+<button class="px-6 py-2.5 rounded-full bg-[#6a5188] text-white font-semibold text-sm shadow-lg active:scale-95 transition-transform hover:opacity-90">Curate</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Featured Video Hero -->
+<section class="relative mb-20 overflow-hidden rounded-[2rem] bg-surface-container-high group">
+<div class="flex flex-col lg:flex-row items-stretch">
+<!-- Video Preview Container -->
+<div class="lg:w-2/3 relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Cinematic wide shot of a dark academic library with floating holographic mathematical formulas and glowing blue light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYgitaz6hY3PtjLq6DAXFmE_tP5xEgmns____yTB1MhC8kq2Maf3pdXTxKuAZqcVJnaa5J4r9OgSHbRB1O4FdyLhnfF-jyFSbA_L2e8qUAg35Y3GsNexqiZQUZsY9JexIfTpQZTcgulW13hFqGeeHz1kLYE812jaHtaqq0DtVj6axahsI9NCBGXAvNkc1rZH31vqruSQaXtYQXoOf4bmz5ZEo8u2ulLsFRARWS-zLwKwW7CIp2Mnt4Ocy4WZbAjIWJg9PDZogI3qI"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+<div class="w-20 h-20 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center border border-white/30 hover:scale-110 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-white text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Content Sidebar -->
+<div class="lg:w-1/3 p-8 md:p-12 flex flex-col justify-center bg-surface-container-high">
+<div class="flex items-center gap-3 mb-6">
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-[10px] font-bold tracking-widest uppercase">Featured Masterclass</span>
+<span class="text-on-surface-variant text-xs font-medium">45:00</span>
+</div>
+<h1 class="font-body text-4xl md:text-5xl text-on-surface leading-tight mb-6 italic">The Geometry of Architecture</h1>
+<p class="font-body text-lg text-on-surface-variant mb-8 leading-relaxed">Explore the mathematical foundations of classical design and the physics of modern structural marvels.</p>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-8 py-3 rounded-full bg-primary text-on-primary font-bold text-xs tracking-wider uppercase transition-all hover:opacity-90 active:scale-95">
+<span class="material-symbols-outlined text-lg">play_circle</span>
+                            Watch Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter Pills -->
+<section class="mb-12 flex flex-wrap gap-3 overflow-x-auto pb-4 scrollbar-hide">
+<button class="px-6 py-3 rounded-full bg-primary text-on-primary font-semibold text-sm transition-all shadow-md">All Subjects</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Mathematics</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Quantum Science</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Computer Logic</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Modern Ethics</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface-variant font-semibold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Linguistics</button>
+</section>
+<!-- Video Gallery (Bento-ish Grid) -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Video Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant close up of a hand drawing complex geometric patterns on a high-tech translucent screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASq5Y6-hTBVHIHlJxbD3iKCZeZPJASieg4MiXV4TNMXV6zf6BJF7TAcIlbJMSJABLELsnUA58GFiqOIZXKFLP7zNimd6LWZ43SDYZ6zaY7ixo3U7N1Q99760JlYBbrkyElZAzsgpIU5VDYoxfThg0hdakchB1JtBMI5xTJ_zKP9sYDKJdv7fiq_FTwas3mbzl7qt5Kfx4TJ6xMqSKNAEAcGoD4mq8Bj7rbyVSIuIbkPFPA78Fn9YV0D7w-L_vMKahF3GODHAo7N2k"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">12:45</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Mathematics</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">Advanced Calculus: The Infinitesimal</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Dr. Elena Vance • 2.4k students</p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Macro photography of a chemical reaction in a glass flask with vibrant teal and magenta colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEKV7zwgiUaqfixbkXGw2lvaFSnvYp5an_vJ--WL7iP8qERGqx-SagLiH3O_oqFZAqMKupAgsiAJJXbC6WkudupsPz2j1-q9k9H5oMJYWCWiVnrd-_zy7mx5r8Pwul2tK36Gr1xnqjqentN0e_9XIKLtFfZ6Vr9dQlM7nTz_6F7LKWzL1ODWc3y3FnWZIs7b8dbanof6jKpP7HwH7Y-laUtmW6XrBu5lKT29whKFhya_D076De2wcEasqeWTsDWZVmlNpO-e6lALw"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">08:12</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Science</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">Molecular Bonding in Organic Chemistry</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Prof. Julian Thorne • 1.1k students</p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist top view of a programmer's desk with a high-end mechanical keyboard and soft blue ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7t50BOrabVHfwvTtdpyPazRN1qMOQNb7_XkwUdwyIATAH6vVB6bR9IYH3sQ8e53vUNNCqE6RenWDoVhdS5sRYK9xZpVTkCQodIZ-V1Y63oo4ZXOsnIgudeyeLwPyxf9uAXEDgo7lRwH9lqBTLQEqQ0mdscrhIdFi9JZFwLtrKZK1XVPa872a93rGVfBJGfVt6XRzu6AfVn_W3R0GV6BvqWURDri92KVlGlZm8aHoLkZMXRQKJpOS0KagGjmfhu74LN4Sks4pjTA8"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">24:30</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Coding</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">Architecting Scalable React Systems</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Sarah Jenkins • 5.8k students</p>
+</div>
+</div>
+<!-- Video Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Abstract visualization of flowing binary data in a 3D dark space with neon blue highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbgo8chmFJXhUMXKMZllTskxMeBJG-M5QmHmK1RS18xw7A0drsrr6rwYHmF7ncf6fOHJACfzZi1D-iHArqzXr3lilhwdOpYEw2FPPBf0jmR9WypEKhgZE2uHu_Wc1lexAkTaJ9UwYIec-dIjqYVRfL2q_HjokFvnLeY31HUwmxCVkJ05C85vbppqiWpecYWbRVcNiDtCpe1PK6-epqSFfUbXUGte9QJ9QPPbiyfMMW9yeMwKcv_aEq-jBwO8TD63TULCccewFZIv4"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">15:55</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Computer Science</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">Data Structures for Modern AI</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Dr. Marcus Wei • 942 students</p>
+</div>
+</div>
+<!-- Video Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Supernova explosion conceptual art with nebula clouds in deep purple and gold lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHAhSwX_OA5cFU4euPaVw-2uOtYU2i47iIG1OheNCmed-uGYVPyty2aOAA-wcqGgdnTC5oXEXu7tWMq88SjZ2ySYlqTd-06ydzeuk4bng6fyZ0zjCbR2uLqAm3DnGxjddqCfGTnwB6SzRXQ-HYEVFukjiyojy1LxPQmWoyxsuFhfDaBtWVjffz5VTgw-7fEWBEWCtnYL6ZF0kRUdN2Bz-Jloa7K60dOW9zSjKiIX4bDYkdEyGZexgVQ4-u7yusG8M5nqSdTePzZ2w"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">19:20</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Science</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">Astrophysics: Mapping the Outer Rim</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Prof. Linda Carter • 3.2k students</p>
+</div>
+</div>
+<!-- Video Card 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-video rounded-3xl overflow-hidden mb-5 bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a fountain pen tip gliding over thick parchment paper with elegant cursive script" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbTPEgfgplmGJGHgyNNL1qHaOkyg9K-VjE1kMYvUQq9JGzcJsyu03LPjOTA5AHd0sr6KUYagLPmOas3MDSIb4QP7iVASgJOpfTQKND8h5xmjXO_hbdf5YUaFns6P6oqUHRCQJTQCsSJNTujWBn-dsh5bjrCqpBwuZ5PJfTdT9OMEFwOLjeJkwVoPLC_XDyqsMYvUMImbLPICZNgUc0qa4vA6TjELzVoHy7w2YAgQj9ZgPEmklxCZMeBaieVGR2dnI_0FbZpS5IpVw"/>
+<div class="absolute bottom-4 right-4 px-2 py-1 bg-black/60 backdrop-blur-md rounded text-[10px] text-white font-bold">11:05</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Humanities</span>
+</div>
+<h3 class="font-body text-xl text-on-surface font-semibold group-hover:text-primary transition-colors">The Art of Persuasive Typography</h3>
+<p class="font-label text-xs text-on-surface-variant mt-2">Oliver Bennett • 1.5k students</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-28 p-12 rounded-[2.5rem] bg-surface-container-low relative overflow-hidden flex flex-col md:flex-row items-center gap-10">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-20 -mt-20"></div>
+<div class="md:w-1/2 z-10">
+<h2 class="font-body text-3xl md:text-4xl text-on-surface mb-6 leading-tight">Elevate your perspective with expert guidance.</h2>
+<p class="font-label text-on-surface-variant text-lg mb-8">Access our full library of over 500+ premium tutorials curated for the modern scholar.</p>
+<button class="px-10 py-4 rounded-full bg-primary text-on-primary font-bold tracking-wider uppercase text-xs hover:shadow-xl transition-all active:scale-95">Explore All Courses</button>
+</div>
+<div class="md:w-1/2 relative">
+<div class="aspect-video rounded-3xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Dynamic collage of diverse students engaged in digital learning with tablets and books in a modern sunlit campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhVgoN3kgizEFzt2eYCA0nR6ZV_k0TC0KggWQsA9ufrnkFuHQTV3PfIU_Tetr51-Us5l36bWm80n2hREEGP2WftUqxYXPkctnfxvRYtBLXTg2S6aWG0Pk6IWsvuLGuzcsk01JVfGWafE9Ni5Q6lILHZyk_DDZAUnCxt1POGMotNMgEaQ4os0nyqcRrrmihFTHgp9CICey-Yp0mvKjbmN-0izJaQpVRRP1mahhoegts_kztfdZqUkonw5bS_qs3QT3XlDC6Y3cUCU4"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-[#6a5188]/10 bg-[#f4f3f6] dark:bg-[#1a1b1e] mt-20">
+<div class="flex flex-col items-center gap-6 w-full max-w-7xl mx-auto px-12">
+<div class="font-serif Newsreader italic text-lg font-semibold text-[#6a5188]">aaarkee</div>
+<div class="flex flex-wrap justify-center gap-8 font-sans Manrope text-xs uppercase tracking-widest">
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Manifesto</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Privacy</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Terms</a>
+<a class="text-[#625981]/60 dark:text-[#a6a0bb]/60 hover:text-[#6a5188] transition-colors" href="#">Contact</a>
+</div>
+<p class="font-sans Manrope text-xs uppercase tracking-widest text-[#625981]/60 text-center">© 2024 AAARKEE Atelier. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>
